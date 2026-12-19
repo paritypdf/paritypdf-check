@@ -1,5 +1,5 @@
 name: 'ParityPDF Check'
-description: 'Run deterministic, read-only PDF/UA-1 (ISO 14289-1) & ADA Title II accessibility checks in CI/CD with zero uploads and SARIF 2.1.0 output.'
+description: 'Zero-upload, read-only PDF/UA-1 & ADA Title II accessibility checks in CI/CD with SARIF 2.1.0 output.'
 author: 'ParityPDF'
 branding:
   icon: 'check-square'
@@ -43,7 +43,7 @@ runs:
   using: 'composite'
   steps:
     - name: Setup Node.js 22
-      uses: actions/setup-node@v4
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
 
