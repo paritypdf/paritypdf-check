@@ -1,0 +1,54 @@
+{
+  "name": "paritypdf-check",
+  "version": "1.0.0",
+  "description": "Read-only CI/CD CLI for deterministic PDF/UA-1 (ISO 14289-1), WCAG 2.1 AA, and ADA Title II accessibility checks. Zero uploads, zero telemetry, SARIF 2.1.0 output.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://paritypdf.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paritypdf/paritypdf-check.git"
+  },
+  "keywords": [
+    "pdf",
+    "accessibility",
+    "pdf-ua",
+    "wcag",
+    "ada-title-ii",
+    "matterhorn",
+    "sarif",
+    "ci-cd",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "paritypdf-check": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@cantoo/pdf-lib": "^2.11.1",
+    "fflate": "^0.8.3",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}
