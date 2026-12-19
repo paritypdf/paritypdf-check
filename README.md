@@ -71,7 +71,7 @@ jobs:
   pdf-a11y:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: paritypdf/paritypdf-check@v1
         with:
           paths: 'docs/pdfs'
